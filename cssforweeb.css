@@ -1,0 +1,71 @@
+
+
+#Pagetop {/*div na górze*/
+    background-color: black;
+    color: white;
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+   align-items: center;
+}
+
+#logo{
+    height: 40px ;
+    width: auto;
+}
+.toolbar a{
+    background-color: blue;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 20px;
+
+}
+
+.toolbar a:hover{
+    background-color: darkblue;
+    cursor: pointer;
+}
+
+#Intro_img {
+    background-image: url('./background1.jpg');
+    background-position: fixed;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: auto;
+    padding-top: 250px;
+    justify-content:space-around;
+    
+}
+
+#Intro_img h5 {
+    float: left; 
+    font-family: "Sofia", sans-serif;
+    font-size: 100px;
+    color: rgb(125, 146, 238);
+    margin-left: 20%;
+    background-color: white;
+}
+
+#Intro_img #Intro_text_img{
+    float: right;  
+    width: 300px;
+    height: auto;
+    padding: 100px;
+}
+
+#txt_above_grid{
+    text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 10px;
+}
+
+.container div {
+    justify-content: space-around;
+  font-size: 30px;
+  text-align: center;
+}
